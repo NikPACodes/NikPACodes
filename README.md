@@ -1,76 +1,86 @@
 <p align="center">
-    <img src="img/min/developer-terminal.min.svg" width="800" alt="NikPACodes — Python Backend Developer"/>
+    <a href="#"><img src="img/terminal/developer-terminal.svg" width="800" alt="NikPACodes — Python Backend Developer"/></a>
 </p>
-
-<p align="center">
-    <img src="img/raw/backend.svg" width="800" alt="$ ls backend/"/>
-</p>
-<img src="img/logos/Python.svg" width="48" alt="Python" title="Python"/>
-<img src="img/logos/Django.svg" width="48" alt="Django" title="Django"/>
-<img src="img/logos/DRF.svg" width="70" alt="DRF" title="DRF"/>
-<img src="img/logos/FastAPI.svg" width="48" alt="FastAPI" title="FastAPI"/>
-    
-
-<p align="center">
-    <img src="img/raw/databases.svg" width="800" alt="$ ls databases/"/>
-</p>
-<img src="img/logos/PostgreSQL.svg" width="48" alt="PostgreSQL" title="PostgreSQL"/>
-<img src="img/logos/Redis.svg" width="48" alt="Redis" title="Redis"/>
-<img src="img/logos/SQLAlchemy.svg" width="60" alt="SQLAlchemy" title="SQLAlchemy"/>
 
 
 <p align="center">
-    <img src="img/raw/async-and-messaging.svg" width="800" alt="$ ls async-and-messaging/"/>
+    <a href="#"><img src="img/terminal/backend.svg" width="800" alt="$ ls backend/"/></a>
 </p>
-<img src="img/logos/RabbitMQ.svg" width="48" alt="RabbitMQ" title="RabbitMQ"/>
+<p align="center">
+    <a href="#"><img src="img/logos/Python.svg" width="48" height="48" align="middle" alt="Python" title="Python"/></a>
+    <a href="#"><img src="img/logos/Django.svg" width="48" height="48" align="middle" alt="Django" title="Django"/></a>
+    <a href="#"><img src="img/logos/FastAPI.svg" width="48" height="48" align="middle" alt="FastAPI" title="FastAPI"/></a>
+</p>
+<p align="center">
+    <kbd><code>DRF</code></kbd> ·
+    <kbd><code>asyncio</code></kbd> ·
+    <kbd><code>aiohttp</code></kbd> ·
+    <kbd><code>Celery</code></kbd>
+</p>
 
 
 <p align="center">
-    <img src="img/raw/testing-and-api.svg" width="800" alt="$ ls testing-and-api/"/>
+    <a href="#"><img src="img/terminal/databases.svg" width="800" alt="$ ls databases/"/></a>
 </p>
-<img src="img/logos/PyTest.svg" width="48" alt="PyTest" title="PyTest"/>
-<img src="img/logos/OpenAPI.svg" width="48" alt="OpenAPI" title="OpenAPI"/>
-<img src="img/logos/Swagger.svg" width="48" alt="Swagger" title="Swagger"/>
-<img src="img/logos/Postman.svg" width="48" alt="Postman" title="Postman"/>
-<img src="img/logos/Bruno.svg" width="48" alt="Bruno" title="Bruno"/>
+<p align="center">
+    <a href="#"><img src="img/logos/PostgreSQL.svg" width="48" height="48" align="middle" alt="PostgreSQL" title="PostgreSQL"/></a>
+    <a href="#"><img src="img/logos/Redis.svg" width="48" height="48" align="middle" alt="Redis" title="Redis"/></a>
+</p>
+<p align="center">
+    <kbd><code>SQL</code></kbd> ·
+    <kbd><code>SQLAlchemy</code></kbd> ·
+    <kbd><code>Alembic</code></kbd>
+</p>
 
 <p align="center">
-    <img src="img/raw/infrastructure.svg" width="800" alt="$ ls infrastructure/"/>
+    <a href="#"><img src="img/terminal/testing-and-api.svg" width="800" alt="$ ls testing-and-api/"/></a>
 </p>
-<img src="img/logos/Linux.svg" width="48" alt="Linux" title="Linux"/>
-<img src="img/logos/Docker.svg" width="48" alt="Docker" title="Docker"/>
-<img src="img/logos/Git.svg" width="48" alt="Git" title="Git"/>
-<img src="img/logos/GitHubAction.svg" width="48" alt="GitHubAction" title="GitHubAction"/>
-<img src="img/logos/GitKraken.svg" width="48" alt="GitKraken" title="GitKraken"/>
+<p align="center">
+    <a href="#"><img src="img/logos/PyTest.svg" width="60" height="60" align="middle" alt="pytest" title="pytest"/></a>
+    <a href="#"><img src="img/logos/Swagger.svg" width="48" height="48" align="middle" alt="Swagger" title="Swagger"/></a>
+    <a href="#"><img src="img/logos/OpenAPI.svg" width="48" height="48" align="middle" alt="OpenAPI" title="OpenAPI"/></a>
+    <a href="#"><img src="img/logos/Postman.svg" width="48" height="48" align="middle" alt="Postman" title="Postman"/></a>
+    <a href="#"><img src="img/logos/Bruno.svg" width="48" height="48" align="middle" alt="Bruno" title="Bruno"/></a>
+</p>
 
 <p align="center">
-    <img src="img/raw/additional.svg" width="800" alt="$ ls additional/"/>
+    <a href="#"><img src="img/terminal/infrastructure.svg" width="800" alt="$ ls infrastructure/"/></a>
 </p>
-<img src="img/logos/HTML5.svg" width="48" alt="HTML5" title="HTML5"/>
-<img src="img/logos/CSS3.svg" width="48" alt="CSS3" title="CSS3"/>
-<img src="img/logos/JS.svg" width="48" alt="JS" title="JS"/>
-<img src="img/logos/Bootstrap.svg" width="48" alt="Bootstrap" title="Bootstrap"/>
-<img src="img/logos/Scala.svg" width="48" alt="Scala" title="Scala"/>
-<img src="img/logos/C++.svg" width="48" alt="C++" title="C++"/>
-
+<p align="center">
+    <a href="#"><img src="img/logos/Ubuntu.svg" width="48" height="48" align="middle" alt="Ubuntu" title="Ubuntu"/></a>
+    <a href="#"><img src="img/logos/Docker.svg" width="70" height="70" align="middle" alt="Docker" title="Docker"/></a>
+    <a href="#"><img src="img/logos/Git.svg" width="48" height="48" align="middle" alt="Git" title="Git"/></a>
+    <a href="#"><img src="img/logos/GitHubAction.svg" width="48" height="48" align="middle" alt="GitHub Actions" title="GitHub Actions"/></a>
+    <a href="#"><img src="img/logos/RabbitMQ.svg" width="48" height="48" align="middle" alt="RabbitMQ" title="RabbitMQ"/></a>
+</p>
 
 <p align="center">
-    <img src="img/raw/tools.svg" width="800" alt="$ ls tools/"/>
+    <a href="#"><img src="img/terminal/additional.svg" width="800" alt="$ ls additional/"/></a>
 </p>
-<img src="img/logos/PyCharm.svg" width="48" alt="PyCharm" title="PyCharm"/>
-<img src="img/logos/Intellij.svg.svg" width="48" alt="Intellij" title="Intellij"/>
-<img src="img/logos/VSCode.svg" width="48" alt="VSCode" title="VSCode"/>
-<img src="img/logos/VisualStudio.svg" width="48" alt="VisualStudio" title="VisualStudio"/>
-<img src="img/logos/Vim.svg" width="48" alt="Vim" title="Vim"/>
-<img src="img/logos/Figma.svg" width="48" alt="Figma" title="Figma"/>
-
+<p align="center">
+    <a href="#"><img src="img/logos/HTML5.svg" width="48" height="48" align="middle" alt="HTML5" title="HTML5"/></a>
+    <a href="#"><img src="img/logos/CSS3.svg" width="48" height="48" align="middle" alt="CSS3" title="CSS3"/></a>
+    <a href="#"><img src="img/logos/JS.svg" width="48" height="48" align="middle" alt="JavaScript" title="JavaScript"/></a>
+    <a href="#"><img src="img/logos/Bootstrap.svg" width="48" height="48" align="middle" alt="Bootstrap" title="Bootstrap"/></a>
+    <a href="#"><img src="img/logos/SAP.svg" width="60" height="60" align="middle" alt="SAP ERP / ABAP" title="SAP ERP / ABAP"/></a>
+    <a href="#"><img src="img/logos/Scala.svg" width="48" height="48" align="middle" alt="Scala" title="Scala"/></a>
+    <a href="#"><img src="img/logos/C++.svg" width="48" height="48" align="middle" alt="C++" title="C++"/></a>
+</p>
 
 <p align="center">
-  <a href="#">
-    <img width="400" align="top" src="gen/metrics/header.svg"/>
-  </a>
-  &emsp;
-  <a href="#">
-    <img width="400" align="top" src="gen/metrics/statistics.svg" />
-  </a>
+    <a href="#"><img src="img/terminal/tools.svg" width="800" alt="$ ls tools/"/></a>
+</p>
+<p align="center">
+    <a href="#"><img src="img/logos/PyCharm.svg" width="48" height="48" align="middle" alt="PyCharm" title="PyCharm"/></a>
+    <a href="#"><img src="img/logos/Intellij.svg" width="48" height="48" align="middle" alt="IntelliJ IDEA" title="IntelliJ IDEA"/></a>
+    <a href="#"><img src="img/logos/VSCode.svg" width="48" height="48" align="middle" alt="VS Code" title="VS Code"/></a>
+    <a href="#"><img src="img/logos/VisualStudio.svg" width="48" height="48" align="middle" alt="Visual Studio" title="Visual Studio"/></a>
+    <a href="#"><img src="img/logos/GitKraken.svg" width="48" height="48" align="middle" alt="GitKraken" title="GitKraken"/></a>
+    <a href="#"><img src="img/logos/Vim.svg" width="48" height="48" align="middle" alt="Vim" title="Vim"/></a>
+    <a href="#"><img src="img/logos/Figma.svg" width="48" height="48" align="middle" alt="Figma" title="Figma"/></a>
+</p>
+
+<p align="center">
+  <a href="#"><img width="400" align="top" src="gen/metrics/header.svg"/></a>
+  <a href="#"><img width="400" align="top" src="gen/metrics/statistics.svg" /></a>
 </p>

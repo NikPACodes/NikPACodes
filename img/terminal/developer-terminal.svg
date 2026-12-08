@@ -102,8 +102,8 @@
       --width: calc(var(--chars) * var(--cell));
     }
     .reveal {
-      width: var(--width);
-      animation: typing var(--duration) steps(var(--chars), end) var(--start) both;
+      width: calc(var(--width) + var(--cell));
+      animation: typing var(--duration) steps(var(--chars), end) var(--start) backwards;
     }
     .prompt, .idle {
       animation: appear 10ms linear var(--start) both;
@@ -111,7 +111,8 @@
     .cursor {
       fill: var(--cursor-color);
       opacity: 0;
-      animation: move var(--duration) steps(var(--chars), end) var(--start) both,
+      transform: translateX(var(--width));
+      animation: move var(--duration) steps(var(--chars), end) var(--start) backwards,
                  active calc(var(--duration) + var(--pause)) linear var(--start) forwards;
     }
     .idle-cursor {
