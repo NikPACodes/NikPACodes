@@ -12,10 +12,10 @@
     <a href="#"><img src="img/logos/FastAPI.svg" width="48" height="48" align="middle" alt="FastAPI" title="FastAPI"/></a>
 </p>
 <p align="center">
-    <kbd><code>DRF</code></kbd> ·
-    <kbd><code>asyncio</code></kbd> ·
-    <kbd><code>aiohttp</code></kbd> ·
-    <kbd><code>Celery</code></kbd>
+    <strong><code>DRF</code></strong> ·
+    <strong><code>asyncio</code></strong> ·
+    <strong><code>aiohttp</code></strong> ·
+    <strong><code>Celery</code></strong>
 </p>
 
 
@@ -27,9 +27,9 @@
     <a href="#"><img src="img/logos/Redis.svg" width="48" height="48" align="middle" alt="Redis" title="Redis"/></a>
 </p>
 <p align="center">
-    <kbd><code>SQL</code></kbd> ·
-    <kbd><code>SQLAlchemy</code></kbd> ·
-    <kbd><code>Alembic</code></kbd>
+    <strong><code>SQL</code></strong> ·
+    <strong><code>SQLAlchemy</code></strong> ·
+    <strong><code>Alembic</code></strong>
 </p>
 
 <p align="center">
