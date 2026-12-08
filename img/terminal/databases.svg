@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="720"
+     height="36"
+     viewBox="0 0 720 36"
+     role="img"
+     aria-label="Technology stack databases">
+
+    <style>
+        svg {
+            --background: #10151b;
+            --border: #303b46;
+            --foreground: #d8dee9;
+            --user: #8fda90;
+            --command: #f2d59b;
+        }
+
+        text {
+            font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+            font-size: 16px;
+            fill: var(--foreground);
+        }
+
+        .bg { fill: var(--background); stroke: var(--border); }
+        .user { fill: var(--user); }
+        .cmd { fill: var(--command); }
+    </style>
+
+    <rect class="bg"
+          x="0.5" y="0.5"
+          width="719" height="35"
+          rx="8"/>
+
+    <text x="16" y="23">
+        <tspan class="user">$</tspan>
+        <tspan class="cmd"> ls </tspan>
+        <tspan>databases/</tspan>
+    </text>
+</svg>

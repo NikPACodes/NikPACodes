@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370" role="img" aria-labelledby="title desc">
+  <title id="title">NikPACodes — Linux terminal</title>
+  <desc id="desc">Nikolay Petukhov, Python Backend Developer. Focus: Backend Architecture, API and Automation, Data and Performance. A terminal types a Python source file.</desc>
+  <style>
+    /* Global settings */
+    svg {
+      --cell: 9.6px;
+      --font-size: 16px;
+      --header-font-size: 13px;
+      --line-height: 23px;
+      --first-line: 66px;
+      --speed: 50ms;
+      --pause: 250ms;
+      --delay: 200ms;
+      --blink-speed: 1s;
+
+      --background: #10151b;
+      --header-background: #202832;
+      --border-color: #303b46;
+      --header-color: #b9c4d1;
+      --foreground: #d8dee9;
+      --cursor-color: #8fda90;
+      --user-color: #8fda90;
+      --directory-color: #86baf7;
+      --command-color: #f2d59b;
+      --keyword-color: #c4a7e7;
+      --attribute-color: #a5c9f2;
+      --string-color: #a5d6a7;
+      --comment-color: #94a3b8;
+    }
+
+    /* Character counts and calculated timeline */
+    .terminal-lines {
+      --n1: 25;
+      --n2: 15;
+      --n3: 0;
+      --n4: 16;
+      --n5: 29;
+      --n6: 37;
+      --n7: 13;
+      --n8: 31;
+      --n9: 27;
+      --n10: 29;
+      --n11: 5;
+      --n12: 2;
+
+      --t1: var(--delay);
+      --t2: calc(var(--t1) + var(--n1) * var(--speed) + var(--pause));
+      --t3: calc(var(--t2) + var(--n2) * var(--speed) + var(--pause));
+      --t4: calc(var(--t3) + var(--n3) * var(--speed) + var(--pause));
+      --t5: calc(var(--t4) + var(--n4) * var(--speed) + var(--pause));
+      --t6: calc(var(--t5) + var(--n5) * var(--speed) + var(--pause));
+      --t7: calc(var(--t6) + var(--n6) * var(--speed) + var(--pause));
+      --t8: calc(var(--t7) + var(--n7) * var(--speed) + var(--pause));
+      --t9: calc(var(--t8) + var(--n8) * var(--speed) + var(--pause));
+      --t10: calc(var(--t9) + var(--n9) * var(--speed) + var(--pause));
+      --t11: calc(var(--t10) + var(--n10) * var(--speed) + var(--pause));
+      --t12: calc(var(--t11) + var(--n11) * var(--speed) + var(--pause));
+      --t13: calc(var(--t12) + var(--n12) * var(--speed) + var(--pause));
+    }
+
+    /* Row mapping */
+    .terminal-lines > g:nth-child(1) { --index: 0; --chars: var(--n1); --start: var(--t1); }
+    .terminal-lines > g:nth-child(2) { --index: 1; --chars: var(--n2); --start: var(--t2); }
+    .terminal-lines > g:nth-child(3) { --index: 2; --chars: var(--n3); --start: var(--t3); }
+    .terminal-lines > g:nth-child(4) { --index: 3; --chars: var(--n4); --start: var(--t4); }
+    .terminal-lines > g:nth-child(5) { --index: 4; --chars: var(--n5); --start: var(--t5); }
+    .terminal-lines > g:nth-child(6) { --index: 5; --chars: var(--n6); --start: var(--t6); }
+    .terminal-lines > g:nth-child(7) { --index: 6; --chars: var(--n7); --start: var(--t7); }
+    .terminal-lines > g:nth-child(8) { --index: 7; --chars: var(--n8); --start: var(--t8); }
+    .terminal-lines > g:nth-child(9) { --index: 8; --chars: var(--n9); --start: var(--t9); }
+    .terminal-lines > g:nth-child(10) { --index: 9; --chars: var(--n10); --start: var(--t10); }
+    .terminal-lines > g:nth-child(11) { --index: 10; --chars: var(--n11); --start: var(--t11); }
+    .terminal-lines > g:nth-child(12) { --index: 11; --chars: var(--n12); --start: var(--t12); }
+    .terminal-lines > g:nth-child(13) { --index: 12; --chars: 0; --start: var(--t13); }
+
+    /* Layout and text */
+    .terminal-lines > g {
+      transform: translateY(calc(var(--first-line) + var(--index) * var(--line-height)));
+    }
+    text {
+      font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+      font-size: var(--font-size);
+      font-variant-ligatures: none;
+      fill: var(--foreground);
+    }
+    .window { fill: var(--background); stroke: var(--border-color); }
+    .header { fill: var(--header-background); }
+    .header-border { stroke: var(--border-color); }
+    .header-title { font-size: var(--header-font-size); fill: var(--header-color); }
+    .user { fill: var(--user-color); }
+    .cwd { fill: var(--directory-color); }
+    .cmd, .type { fill: var(--command-color); }
+    .keyword { fill: var(--keyword-color); }
+    .attr { fill: var(--attribute-color); }
+    .string { fill: var(--string-color); }
+    .comment { fill: var(--comment-color); }
+
+    /* Animation */
+    .row {
+      --duration: calc(var(--chars) * var(--speed));
+      --width: calc(var(--chars) * var(--cell));
+    }
+    .reveal {
+      width: calc(var(--width) + var(--cell));
+      animation: typing var(--duration) steps(var(--chars), end) var(--start) backwards;
+    }
+    .prompt, .idle {
+      animation: appear 10ms linear var(--start) both;
+    }
+    .cursor {
+      fill: var(--cursor-color);
+      opacity: 0;
+      transform: translateX(var(--width));
+      animation: move var(--duration) steps(var(--chars), end) var(--start) backwards,
+                 active calc(var(--duration) + var(--pause)) linear var(--start) forwards;
+    }
+    .idle-cursor {
+      fill: var(--cursor-color);
+      animation: blink var(--blink-speed) step-end infinite;
+    }
+
+    @keyframes typing { from { width: 0; } to { width: var(--width); } }
+    @keyframes move { from { transform: translateX(0); } to { transform: translateX(var(--width)); } }
+    @keyframes active { 0%, 95% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .prompt, .cursor, .idle, .idle-cursor { animation: none; }
+    }
+  </style>
+  <!-- Window chrome -->
+  <rect x="0.5" y="0.5" width="719" height="369" rx="12" class="window"/>
+  <path d="M12 1H708Q719 1 719 12V38H1V12Q1 1 12 1Z" class="header"/>
+  <path d="M1 38H719" class="header-border"/>
+  <text x="360" y="24" text-anchor="middle" class="header-title">nikpacodes@linux: ~</text>
+  <!-- Terminal lines -->
+  <g class="terminal-lines">
+    <g class="row">
+      <clipPath id="line-1"><rect class="reveal" x="214" y="-18" width="240" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="user">nikpacodes@linux</tspan><tspan>:</tspan><tspan class="cwd">~</tspan><tspan>$</tspan></text>
+      <text x="214" y="0" textLength="240" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-1)"><tspan class="cmd">cat</tspan><tspan class="plain"> &gt; developer.py &lt;&lt;</tspan><tspan class="string">'PY'</tspan></text>
+      <rect class="cursor" x="214" y="-15" width="2" height="19"/>
+    </g>
+    <g class="row">
+      <clipPath id="line-2"><rect class="reveal" x="42" y="-18" width="144" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="144" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-2)"><tspan class="comment"># Hello, World!</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <g><text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text></g>
+    <g class="row">
+      <clipPath id="line-4"><rect class="reveal" x="42" y="-18" width="153.6" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="153.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-4)"><tspan class="keyword">class</tspan><tspan class="plain"> </tspan><tspan class="type">Developer</tspan><tspan class="plain">:</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <g class="row">
+      <clipPath id="line-5"><rect class="reveal" x="42" y="-18" width="278.4" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="278.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-5)"><tspan class="attr">    name</tspan><tspan class="plain"> = </tspan><tspan class="string">"Nikolay Petukhov"</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <g class="row">
+      <clipPath id="line-6"><rect class="reveal" x="42" y="-18" width="355.2" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="355.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-6)"><tspan class="attr">    role</tspan><tspan class="plain"> = </tspan><tspan class="string">"Python Backend Developer"</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <g class="row">
+      <clipPath id="line-7"><rect class="reveal" x="42" y="-18" width="124.8" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="124.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-7)"><tspan class="attr">    focus</tspan><tspan class="plain"> = (</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <g class="row">
+      <clipPath id="line-8"><rect class="reveal" x="42" y="-18" width="297.6" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="297.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-8)"><tspan class="plain">        </tspan><tspan class="string">"Backend Architecture"</tspan><tspan class="plain">,</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <g class="row">
+      <clipPath id="line-9"><rect class="reveal" x="42" y="-18" width="259.2" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="259.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-9)"><tspan class="plain">        </tspan><tspan class="string">"API &amp; Automation"</tspan><tspan class="plain">,</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <g class="row">
+      <clipPath id="line-10"><rect class="reveal" x="42" y="-18" width="278.4" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="278.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-10)"><tspan class="plain">        </tspan><tspan class="string">"Data &amp; Performance"</tspan><tspan class="plain">,</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <g class="row">
+      <clipPath id="line-11"><rect class="reveal" x="42" y="-18" width="48" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="48" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-11)"><tspan class="plain">    )</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <g class="row">
+      <clipPath id="line-12"><rect class="reveal" x="42" y="-18" width="19.2" height="24"/></clipPath>
+      <text x="22" class="prompt"><tspan class="comment">&gt;</tspan></text>
+      <text x="42" y="0" textLength="19.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#line-12)"><tspan class="string">PY</tspan></text>
+      <rect class="cursor" x="42" y="-15" width="2" height="19"/>
+    </g>
+    <!-- A new shell prompt appears after the here-document closes. -->
+    <g class="idle">
+      <text x="22"><tspan class="user">nikpacodes@linux</tspan><tspan>:</tspan><tspan class="cwd">~</tspan><tspan>$</tspan></text>
+      <rect class="idle-cursor" x="214" y="-15" width="9" height="19"/>
+    </g>
+  </g>
+</svg>

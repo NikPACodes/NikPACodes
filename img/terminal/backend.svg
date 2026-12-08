@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="720"
+     height="64"
+     viewBox="0 0 720 64"
+     role="img"
+     aria-label="Technology stack backend">
+
+    <style>
+        svg {
+            --background: #10151b;
+            --border: #303b46;
+            --foreground: #d8dee9;
+            --user: #8fda90;
+            --cwd: #86baf7;
+            --command: #f2d59b;
+            --font-size: 16px;
+        }
+
+        text {
+            font-family: 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+            font-size: var(--font-size);
+            fill: var(--foreground);
+        }
+
+        .bg {
+            fill: var(--background);
+            stroke: var(--border);
+        }
+
+        .user { fill: var(--user); }
+        .cwd  { fill: var(--cwd); }
+        .cmd  { fill: var(--command); }
+    </style>
+
+    <rect class="bg"
+          x="0.5"
+          y="0.5"
+          width="719"
+          height="63"
+          rx="8"/>
+
+    <text x="16" y="24">
+        <tspan class="user">nikpacodes@linux</tspan>:<tspan class="cwd">~/tech-stack</tspan>
+    </text>
+
+    <text x="16" y="47">
+        <tspan class="user">$</tspan>
+        <tspan class="cmd">ls</tspan>
+        backend/
+    </text>
+</svg>
