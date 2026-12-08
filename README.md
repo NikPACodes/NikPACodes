@@ -1,10 +1,10 @@
 <p align="center">
-    <a href="#"><img src="img/terminal/developer-terminal.svg" width="800" alt="NikPACodes — Python Backend Developer"/></a>
+    <a href="#"><img src="img/terminal/developer-terminal.svg" width="700" alt="NikPACodes — Python Backend Developer"/></a>
 </p>
 
 
 <p align="center">
-    <a href="#"><img src="img/terminal/backend.svg" width="800" alt="$ ls backend/"/></a>
+    <a href="#"><img src="img/terminal/backend.svg" width="700" alt="$ ls backend/"/></a>
 </p>
 <p align="center">
     <a href="#"><img src="img/logos/Python.svg" width="48" height="48" align="middle" alt="Python" title="Python"/></a>
@@ -20,7 +20,7 @@
 
 
 <p align="center">
-    <a href="#"><img src="img/terminal/databases.svg" width="800" alt="$ ls databases/"/></a>
+    <a href="#"><img src="img/terminal/databases.svg" width="700" alt="$ ls databases/"/></a>
 </p>
 <p align="center">
     <a href="#"><img src="img/logos/PostgreSQL.svg" width="48" height="48" align="middle" alt="PostgreSQL" title="PostgreSQL"/></a>
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-    <a href="#"><img src="img/terminal/testing-and-api.svg" width="800" alt="$ ls testing-and-api/"/></a>
+    <a href="#"><img src="img/terminal/testing-and-api.svg" width="700" alt="$ ls testing-and-api/"/></a>
 </p>
 <p align="center">
     <a href="#"><img src="img/logos/PyTest.svg" width="60" height="60" align="middle" alt="pytest" title="pytest"/></a>
@@ -44,7 +44,7 @@
 </p>
 
 <p align="center">
-    <a href="#"><img src="img/terminal/infrastructure.svg" width="800" alt="$ ls infrastructure/"/></a>
+    <a href="#"><img src="img/terminal/infrastructure.svg" width="700" alt="$ ls infrastructure/"/></a>
 </p>
 <p align="center">
     <a href="#"><img src="img/logos/Ubuntu.svg" width="48" height="48" align="middle" alt="Ubuntu" title="Ubuntu"/></a>
@@ -55,7 +55,7 @@
 </p>
 
 <p align="center">
-    <a href="#"><img src="img/terminal/additional.svg" width="800" alt="$ ls additional/"/></a>
+    <a href="#"><img src="img/terminal/additional.svg" width="700" alt="$ ls additional/"/></a>
 </p>
 <p align="center">
     <a href="#"><img src="img/logos/HTML5.svg" width="48" height="48" align="middle" alt="HTML5" title="HTML5"/></a>
@@ -68,7 +68,7 @@
 </p>
 
 <p align="center">
-    <a href="#"><img src="img/terminal/tools.svg" width="800" alt="$ ls tools/"/></a>
+    <a href="#"><img src="img/terminal/tools.svg" width="700" alt="$ ls tools/"/></a>
 </p>
 <p align="center">
     <a href="#"><img src="img/logos/PyCharm.svg" width="48" height="48" align="middle" alt="PyCharm" title="PyCharm"/></a>
